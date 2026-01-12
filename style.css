@@ -1,0 +1,22 @@
+* {
+  font-size: 16px;
+}
+
+#app {
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+}
+
+h1 {
+  font-size: 32px;
+}
+
+li {
+  list-style-type: none;
+}
+
+input {
+  font-size: 16px;
+}
